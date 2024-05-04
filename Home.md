@@ -1,5 +1,5 @@
-#Workshop #6
-En el siguiente reporte se documentará la realización del Workshop #6, 
+# Workshop #6
+En el siguiente reporte se documentará la realización del Workshop #6, en donde se explicarán generalidades de la solución propuesta.
 ## Diagrama de Actividades
 ![Diagrama de Actividad drawio](https://github.com/Dikid16/Last-Workshop/assets/102059573/c2979eb3-bd03-42c6-a739-fbe3cccadf66)
 ## Documentación del código
