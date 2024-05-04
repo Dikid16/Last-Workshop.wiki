@@ -8,3 +8,5 @@ A continuación se documentará el código realizado en Arduino IDE por medio de
 ## Testing
 
  
+![Diagrama de Actividad drawio](https://github.com/Dikid16/Last-Workshop/assets/102059573/c2979eb3-bd03-42c6-a739-fbe3cccadf66)
+
